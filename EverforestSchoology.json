@@ -1,0 +1,72 @@
+{
+  "color": {
+    "custom": {
+      "background": "#2b3339",
+      "border": "#37424d",
+      "hover": "#37424d",
+      "link": "#7fbbb3",
+      "primary": "#2f383e"
+    },
+    "modern": {
+      "calendar": [
+        "#a7c080",
+        "#83c092",
+        "#d699b6",
+        "#efebd4",
+        "#e67e80",
+        "#e69875",
+        "#dbbc7f",
+        "#8da101",
+        "#93b259",
+        "#6a9e97",
+        "#5f8f9a",
+        "#a06f86",
+        "#b85f62",
+        "#b87052",
+        "#a88d4e",
+        "#9da9a0",
+        "#859289",
+        "#7a8478",
+        "#d3c6aa",
+        "#b5c98e",
+        "#9bd0b5",
+        "#9ccbd2",
+        "#e5b3cb",
+        "#f09a9c",
+        "#f2b393",
+        "#e8d3a0",
+        "#a9c95e",
+        "#c98da7",
+        "#c77f5e",
+        "#b89a5e"
+      ],
+      "dark": true,
+      "interface": {
+        "accent": "#37424d",
+        "active": "rgba(167, 192, 128, 0.1)",
+        "border": "#9da9a0",
+        "error": "#e67e80",
+        "grades": "#a7c080",
+        "highlight": "rgba(141, 161, 1, 0.2)",
+        "input": "#37424d",
+        "primary": "#2b3339",
+        "secondary": "#2f383e"
+      },
+      "options": {
+        "borderRadius": 5,
+        "borderSize": 1,
+        "padding": 10
+      },
+      "text": {
+        "contrast": "#d3c6aa",
+        "muted": "#7a8478",
+        "primary": "#d3c6aa"
+      }
+    }
+  },
+  "logo": {
+    "preset": "schoology_plus"
+  },
+  "name": "Everforest",
+  "version": 2
+}
