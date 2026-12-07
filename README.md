@@ -1,4 +1,4 @@
-# everforestdarkschoology
+# Everforest-Schoology
 Everforest port for schoology
 # Preview
 <img width="630" height="561" alt="image" src="https://github.com/user-attachments/assets/18ecb48a-bad0-441c-ba28-41eb1086e1d3" />
