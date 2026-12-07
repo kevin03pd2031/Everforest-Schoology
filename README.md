@@ -16,4 +16,5 @@ Everforest port for schoology
 GNU General Public Licence 3.0  See [Licence](https://github.com/kevin03pd2031/Everforest-Schoology/blob/main/LICENSE)
 # Other stuff
 *No AI is used to make this thing*
+
 [Everforest](https://github.com/sainnhe/everforest) color scheme by [Sainnhe Park](https://github.com/sainnhe)
