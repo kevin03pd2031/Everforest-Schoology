@@ -13,7 +13,7 @@ Everforest port for schoology
 4. Select Import
 5. Copy json and paste it in
 # Licence
-GNU General Public Licence 3.0  See [Licence](https://github.com/kevin03pd2031/Everforest-Schoology/blob/main/LICENSE)
+GNU General Public Licence v3.0  See [Licence](https://github.com/kevin03pd2031/Everforest-Schoology/blob/main/LICENSE)
 # Other stuff
 *No AI is used to make this thing*
 
